@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "976057628246",
+    "project_id": "tourismapp-4d69d",
+    "storage_bucket": "tourismapp-4d69d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:976057628246:android:1a82879853cc3e5194edf7",
+        "android_client_info": {
+          "package_name": "com.kingdave17.tura"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "976057628246-7a3l8bdv4k59f9cd041p8lfpmqpglf78.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.kingdave17.tura",
+            "certificate_hash": "dec96be8e0a1adc115a5d9073a80c860e921e346"
+          }
+        },
+        {
+          "client_id": "976057628246-mds9pv1s3go43qoemdumst31049ad6b5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJ53M3LhUtrQn9oNt_sRej07tALMXCZpY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "976057628246-mds9pv1s3go43qoemdumst31049ad6b5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

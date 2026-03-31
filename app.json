@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "Tura",
+    "slug": "TouringApp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "edgeToEdgeEnabled": true,
+    "predictiveBackGestureEnabled": false,
+    "extra": {
+      "eas": {
+        "projectId": "ce4b447c-8d4c-4599-888f-0e72c539433e"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#008751"
+      },
+      "config": {
+        "googleMaps": {
+          "apiKey": null
+        }
+  },
+      "package": "com.kingdave17.tura"
+    },
+    "platforms": ["ios", "android", "web"],
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}
